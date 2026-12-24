@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://xn--h50bj6j3ok0ye9lqnoay7i.com/sitemap.xml
+Sitemap: https://xn--299akkw2lq1km0fsmb03p1sd.com/sitemap.xml
